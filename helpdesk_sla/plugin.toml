@@ -11,7 +11,7 @@ the policy's working hours, minus days off, and stop while the ticket waits on t
 warn the owner before they run out, record when they did, restart when a ticket is reopened, and set the ticket's due
 date. Reports show compliance by policy. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["helpdesk_ticket", "helpdesk", "party"]
 capabilities = ["db::query", "db::mutate", "events::emit", "events::subscribe", "plugins::call", "notify::send"]
 access_models = [

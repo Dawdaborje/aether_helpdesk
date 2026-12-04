@@ -14,7 +14,7 @@ may stop the ones after them; a rule can fire once per ticket; rules that undo e
 same list of actions applied by an agent with one click. Any rule can be tried on a ticket first to see what it would
 do. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["helpdesk_ticket", "helpdesk"]
 capabilities = ["db::query", "db::mutate", "plugins::call", "events::subscribe", "communication::send", "email::send", "notify::send", "scheduler::enqueue"]
 access_models = [

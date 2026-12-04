@@ -11,7 +11,7 @@ on the customer or on a third party is a state of its own, so the SLA clocks (he
 merged, split and nested, carry time, tags and a link to a record in another plugin, and are rated by the requester.
 Every step is announced as an event for SLA, automation and reporting. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["helpdesk", "party", "company"]
 capabilities = ["db::query", "db::mutate", "db::transaction", "events::emit", "events::subscribe", "plugins::call", "communication::send", "email::send", "notify::send", "scheduler::enqueue"]
 access_models = [

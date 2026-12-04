@@ -13,7 +13,7 @@ the person just wrote (the quoted conversation and signature go). The ticket plu
 reference in the subject, or by the message it answers) and replies go out from the mailbox's address. A message that
 could not be handled stays in the inbox, is retried, and can be retried by hand. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["helpdesk_ticket", "helpdesk"]
 capabilities = ["db::query", "db::mutate", "plugins::call", "scheduler::enqueue"]
 access_models = [

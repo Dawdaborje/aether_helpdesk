@@ -8,7 +8,7 @@ long_description = """
 Teams, agents, priorities, ticket types, tags and helpdesk settings. Written in Rust.
 See docs/design.md in this plugin (helpdesk/docs/design.md).
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["party", "company", "number_sequence"]
 capabilities = ["db::query", "db::mutate", "events::emit", "plugins::call"]
 access_models = [

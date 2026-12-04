@@ -12,7 +12,7 @@ reaching the customer as a blank. Replies are suggested for a ticket by the word
 through the ticket plugin so email, first-response stamps, SLA and events work as for any reply. Each agent can keep a
 signature. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["helpdesk_ticket", "helpdesk", "party"]
 capabilities = ["db::query", "db::mutate", "plugins::call"]
 access_models = [
